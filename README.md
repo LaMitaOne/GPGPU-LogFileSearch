@@ -2,7 +2,7 @@
 
 A lightweight, zero-dependency **OpenGL 4.3 Compute Shader** log scanner for Delphi to search millions of log lines in milliseconds. I built this just to test headless GPU speeds on massive datasets — feel free to have fun with it!
    
-**Just 486 lines of code(includes shader) and that's it.** So you see, it's really no big thing in code... but a huge difference in time.  
+**Just 486 lines of code(includes shader) and that's it.** So you see, it's really no big thing in code... but a huge difference in time (& Energy).  
             
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/LaMitaOne/GPGPU-LogFileSearch)    
 

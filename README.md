@@ -42,3 +42,6 @@ Hits := FGPUFilter.Filter('timeout', LOG_LVL_ALL, 0, 86399, TotalMatches, GpuMS)
 - **Delphi** with standard RTL + `Winapi.OpenGLext`.
 - Windows GPU/driver supporting **OpenGL 4.3+** (NVIDIA, AMD, or Intel integrated).
 - Released under the **MIT License**.
+
+
+  DataSet Filter GPU Compute Shader Sample https://github.com/LaMitaOne/GPGPU-DataSetFilter   
